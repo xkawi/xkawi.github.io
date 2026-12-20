@@ -588,6 +588,13 @@ h1, h2, h3 {
   border-top: 1px solid var(--border);
 }
 
+.article-colophon {
+  font-size: 0.8125rem;
+  color: var(--text-faint);
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
 .article-back {
   font-size: 0.875rem;
   color: var(--text-muted);
