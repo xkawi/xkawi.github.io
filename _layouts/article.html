@@ -21,6 +21,9 @@ layout: default
   </div>
 
   <footer class="article-page-footer">
+    {% if page.ai_assisted %}
+      <p class="article-colophon">Drafted with Claude, reviewed and edited by {{ site.author }}.</p>
+    {% endif %}
     <a href="{{ '/articles/' | relative_url }}" class="article-back">← All articles</a>
   </footer>
 
